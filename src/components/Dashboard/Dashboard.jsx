@@ -1,3 +1,4 @@
+import ChartSection from "./ChartSection";
 import StatsGrid from "./StatsGrid";
 
 function Dashboard() {
@@ -5,6 +6,8 @@ function Dashboard() {
     <div className="space-y-6">
       {/* Stats Grid */}
       <StatsGrid />
+
+      <ChartSection/>
     </div>
   );
 }
